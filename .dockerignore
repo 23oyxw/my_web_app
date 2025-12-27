@@ -1,0 +1,25 @@
+# 忽略虚拟环境
+venv/
+.venv/
+env/
+
+# 忽略Python缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 忽略IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 忽略数据文件（部分）
+data/*.log
+models/*.pkl
+
+# 忽略大文件
+*.zip
+*.tar.gz
